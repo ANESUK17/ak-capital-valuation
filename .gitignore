@@ -1,0 +1,9 @@
+.Rhistory
+.RData
+.Rproj.user
+rsconnect/
+app.html
+app.py
+report_template.Rmd
+requirements.txt
+sample_data.csv
